@@ -2,6 +2,8 @@
 
 A lightweight macOS menu bar application for scheduling automatic system shutdowns.
 
+![Shutdown Controller screenshot](ShutdownController.png)
+
 ## Features
 
 - Menu bar interface
