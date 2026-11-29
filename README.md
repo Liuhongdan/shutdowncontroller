@@ -49,7 +49,7 @@ To build a DMG:
 The DMG will be created at:
 
 ```text
-build/ShutdownController-1.2.1.dmg
+build/ShutdownController-1.2.2.dmg
 ```
 
 ## Change and Build Rule

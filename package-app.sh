@@ -32,9 +32,9 @@ cat << 'EOF' > "$APP_BUNDLE/Contents/Info.plist"
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
-    <string>1.2.1</string>
+    <string>1.2.2</string>
     <key>CFBundleVersion</key>
-    <string>4</string>
+    <string>5</string>
     <key>NSAppleEventsUsageDescription</key>
     <string>Shutdown Controller uses System Events to shut down your Mac at scheduled times.</string>
     <key>LSMinimumSystemVersion</key>

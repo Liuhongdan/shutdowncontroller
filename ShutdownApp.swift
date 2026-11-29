@@ -45,7 +45,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         }
 
         popover.contentSize = NSSize(width: 280, height: 410)
-        popover.behavior = .semitransient
+        popover.behavior = .transient
         popover.contentViewController = NSHostingController(rootView: ContentView())
     }
 
